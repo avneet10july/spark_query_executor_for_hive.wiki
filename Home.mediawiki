@@ -3,6 +3,10 @@ Welcome to the spark_query_executor_for_hive wiki!
 ### Access hive table from spark-shell
 ### Start Spark2 Thrift Server from Ambari
 
+move to 
+cd /usr/hdp/current/spark-client
+su spark
+
 scala> hiveContext.sql("select * from xademo.call_detail_records").show();
 scala> hiveContext.sql("select count(1) from xademo.call_detail_records").show();
 scala> hiveContext.sql("create table avdb.cdr as select * from xademo.call_detail_records where 1=2").show();
